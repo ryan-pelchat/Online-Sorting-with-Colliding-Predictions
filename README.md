@@ -1,8 +1,8 @@
 # Online Sorting with Colliding Predictions — Lean 4 Verification
 
 [![Lean 4.19.0](https://img.shields.io/badge/Lean-v4.19.0-blue)](lean-toolchain)
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/YOUR_USERNAME/YOUR_REPO/blob/main/notebooks/EECS6111_Colliding_Predictions_Lean.ipynb)
-[![Verify Lean 4 Proofs](https://github.com/YOUR_USERNAME/YOUR_REPO/actions/workflows/verify.yml/badge.svg)](https://github.com/YOUR_USERNAME/YOUR_REPO/actions/workflows/verify.yml)
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/ryan-pelchat/Online-Sorting-with-Colliding-Predictions/blob/main/notebooks/EECS6111_Colliding_Predictions_Lean.ipynb)
+[![Verify Lean 4 Proofs](https://github.com/ryan-pelchat/Online-Sorting-with-Colliding-Predictions/actions/workflows/verify.yml/badge.svg)](https://github.com/ryan-pelchat/Online-Sorting-with-Colliding-Predictions/actions/workflows/verify.yml)
 
 > **Before publishing:** Replace `ryan-pelchat/Online-Sorting-with-Colliding-Predictions` in the badges above and in the BibTeX snippet below with your actual GitHub path.
 
@@ -54,7 +54,7 @@ Every major result in Section 2 maps directly to a declaration in [`CollisionRep
 Requires [`elan`](https://github.com/leanprover/elan) and Python 3.10+.
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/YOUR_REPO.git
+git clone https://github.com/ryan-pelchat/Online-Sorting-with-Colliding-Predictions.git
 cd YOUR_REPO
 
 # Fetch precompiled Mathlib cache for pinned commit c44e0c8ee63c (avoids building Mathlib from source)
@@ -104,7 +104,7 @@ All five Section 2 results and the combined exact ratio are verified.
   author       = {Gregory Moroie and Ryan Pelchat},
   title        = {Lean 4 Formalization of Online Sorting with Colliding Predictions (Section 2)},
   year         = {2026},
-  howpublished = {\url{https://github.com/YOUR_USERNAME/YOUR_REPO}},
+  howpublished = {\url{https://github.com/ryan-pelchat/Online-Sorting-with-Colliding-Predictions}},
   note         = {EECS 6111 companion artifact; Lean~4.19.0, Mathlib commit c44e0c8ee63c}
 }
 ```
