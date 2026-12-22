@@ -4,8 +4,6 @@
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/ryan-pelchat/Online-Sorting-with-Colliding-Predictions/blob/main/notebooks/EECS6111_Colliding_Predictions_Lean.ipynb)
 [![Verify Lean 4 Proofs](https://github.com/ryan-pelchat/Online-Sorting-with-Colliding-Predictions/actions/workflows/verify.yml/badge.svg)](https://github.com/ryan-pelchat/Online-Sorting-with-Colliding-Predictions/actions/workflows/verify.yml)
 
-> **Before publishing:** Replace `ryan-pelchat/Online-Sorting-with-Colliding-Predictions` in the badges above and in the BibTeX snippet below with your actual GitHub path.
-
 Machine-checked **Lean 4** formalization of Section 2 of *Online Sorting with Colliding Predictions* (EECS 6111, York University) by **Gregory Moroie** and **Ryan Pelchat**.
 
 ## Scope
