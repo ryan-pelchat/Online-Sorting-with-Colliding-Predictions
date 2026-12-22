@@ -9,7 +9,7 @@ Machine-checked **Lean 4** formalization of Section 2 of *Online Sorting with Co
 ## Scope
 
 * **Formalized & verified:** All mathematical definitions from Section 1 required to state the model (cyclic linear probing, irrevocability and online causality, minimum-edit repairs, and $c_{\mathrm{rep}}$) and **all five named results of Section 2** (Lemmas 2.1–2.3, Theorems 2.4–2.5), together with the combined exact worst-case ratio $\min\{4k+1, n-1\}$ for arbitrary real-valued streams $x_1, \dots, x_n \in \mathbb{R}$, all $n \ge 2$, and all $0 \le k \le n-1$.
-* **Not formalized:** Sections 3 (cost-consistent lower bound and reserve rule) and 4 (integration with Olson's block-based algorithm) are outside the scope of this Lean artifact.
+* **Not formalized:** Sections 3 (cost-consistent lower bound and reserve rule) and 4 (integration with Olson's block-based algorithm).
 
 ## Proof Structure
 
