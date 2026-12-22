@@ -13,11 +13,18 @@ jobs:
       - name: Check out repository
         uses: actions/checkout@v4
 
-      - name: Build Lean 4 formalization with Mathlib cache
-        uses: leanprover/lean-action@v1
-        with:
-          auto-config: false
-          build: true
+      - name: Install elan
+        run: |
+          curl https://elan.lean-lang.org/elan-init.sh -sSf | sh -s -- -y --default-toolchain none
+          echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
+
+      - name: Resolve pinned Mathlib and fetch cache
+        run: |
+          lake update
+          lake exe cache get
+
+      - name: Build Lean 4 formalization
+        run: lake build
 
       - name: Run axiom & synchronization audit
         run: python3 scripts/audit.py
